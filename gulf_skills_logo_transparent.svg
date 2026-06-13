@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="700" viewBox="0 0 2200 700">
+<rect width="2200" height="700" fill="none"/>
+<g transform="translate(40,10)">
+  <path d="M80 355 A235 235 0 1 1 535 345" fill="none" stroke="#004a8f" stroke-width="32" stroke-linecap="round"/>
+  <path d="M115 355 A200 200 0 1 1 500 350" fill="none" stroke="#002d5f" stroke-width="18" stroke-linecap="round"/>
+  <polygon points="250,300 250,170 305,135 305,435 250,435" fill="#004a8f" stroke="#002d5f" stroke-width="4"/>
+  <polygon points="315,255 315,90 380,135 380,435 315,435" fill="#004a8f" stroke="#002d5f" stroke-width="4"/>
+  <polygon points="390,290 390,185 450,220 450,435 390,435" fill="#004a8f" stroke="#002d5f" stroke-width="4"/>
+  <polygon points="185,335 185,240 240,205 240,435 185,435" fill="#004a8f" stroke="#002d5f" stroke-width="4"/>
+  <polyline points="170,395 295,520 555,230" fill="none" stroke="#ebb02d" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="170,395 295,520 555,230" fill="none" stroke="#cb8b14" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="650" y="390" font-family="Arial, Helvetica, sans-serif" font-size="190" font-weight="800" fill="#004a8f">Gulf</text>
+<text x="1058" y="390" font-family="Arial, Helvetica, sans-serif" font-size="190" font-weight="800" fill="#ebb02d">Skills</text>
+<line x1="650" y1="465" x2="1580" y2="465" stroke="#ebb02d" stroke-width="10"/>
+<text x="650" y="545" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="800" letter-spacing="7" fill="#002d5f">TECHNICAL TRAINING CENTER</text>
+</svg>
